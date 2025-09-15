@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BirthdayGo — Δώρα γενεθλίων με αυθημερόν</title>
+  <link rel="stylesheet" href="styles.css?v=7">
+<script src="app.js?v=7" defer></script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+</head>
+
+
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header__row">
+      <a class="logo" href="#top">BirthdayGo</a>
+        <!-- Hamburger button -->
+    <button class="nav-toggle" aria-label="Menu" aria-controls="siteNav" aria-expanded="false">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+    <!-- Navigation -->
+    <nav id="siteNav" class="nav">
+      <a href="#how">Πώς δουλεύει</a>
+      <a href="#gifts">Δώρα</a>
+      <a href="#forms">Coming Soon</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="section hero">
+    <div class="container hero__wrap">
+      <h1>Δεν θα ξεχάσεις ποτέ ξανά  τα γενέθλια 🎉</h1>
+      <p class="lead">
+        Φτιάξε υπενθύμιση, διάλεξε δώρο από τοπικά μαγαζιά ή στείλε δωροκάρτα.
+        Αυθημερόν παράδοση όπου υποστηρίζεται.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn-primary" href="#gifts">Δες τα δώρα</a>
+        <a class="btn btn-secondary" href="#forms">Δήλωσε ενδιαφέρον</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Πώς δουλεύει -->
+  <section id="how" class="section">
+    <div class="container">
+      <h2>Πώς δουλεύει:</h2>
+      <div class="how__grid">
+        <div class="how__card">
+          <div class="how__num">1</div>
+          <h3>Καταχώρησε τα γενέθλια</h3>
+          <p>Φτιάξε λίστα φίλων & ημερομηνιών για να μην ξεχάσεις καμία γιορτή.</p>
+        </div>
+        <div class="how__card">
+          <div class="how__num">2</div>
+          <h3>Διάλεξε δώρο ή δωροκάρτα</h3>
+          <p>Από ανθοπωλεία, κοσμηματοπωλεία και άλλα τοπικά καταστήματα.</p>
+        </div>
+        <div class="how__card">
+          <div class="how__num">3</div>
+          <h3>Παράδοση την ίδια μέρα</h3>
+          <p>Όπου υπάρχει συνεργάτης διανομής και δυνατότητα αυθημερόν.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Επιλογές δώρου -->
+  <section id="gifts" class="section alt">
+    <div class="container gifts">
+      <h2>Επιλογές δώρου</h2> 
+
+    <!-- Φίλτρα -->
+    <div class="gifts__filters">
+      <div class="gifts__filter">
+        <label for="giftCity">Πόλη</label>
+        <div class="select select--pill">
+          <select id="giftCity">
+            <option value="all">Όλες</option>
+            <option value="Αθήνα">Αθήνα</option>
+            <option value="Θεσσαλονίκη">Θεσσαλονίκη</option>
+            <option value="Πάτρα">Πάτρα</option>
+            <option value="Λάρισα">Λάρισα</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="gifts__chips" id="giftCats">
+        <button class="chip chip--active" data-cat="all">Όλα</button>
+        <button class="chip" data-cat="jewelry">Κοσμηματοπωλεία</button>
+        <button class="chip" data-cat="flowers">Ανθοπωλεία</button>
+        <button class="chip" data-cat="sweets">Γλυκά</button>
+        <button class="chip" data-cat="wine">Κρασιά</button>
+      </div>
+    </div>
+
+    <!-- GRID (4 στήλες σταθερές) -->
+    <div class="gifts__grid" id="giftGrid">
+      <!-- 1 -->
+      <article class="gift-card" data-city="Αθήνα" data-cat="jewelry"
+               data-name="Orama Jewelry" data-category="Κοσμηματοπωλείο" data-giftcard="yes" data-sameday="yes"
+               data-img="https://i.pinimg.com/1200x/8a/83/13/8a8313264a64afc027d0b20049598485.jpg">
+        <img class="gift-card__img" alt="Orama Jewelry" />
+        <div class="gift-card__body">
+          <h3>Orama Jewelry</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Αθήνα</span>
+          </div>
+          <p class="muted">Κοσμηματοπωλείο</p>
+          <div class="badges">
+            <span class="badge badge--same">Αυθημερόν</span>
+            <span class="badge badge--card">Δωροκάρτα</span>
+          </div>
+          <ul class="meta"><li>Επιλογές: <strong>Δώρα</strong> • <strong>Δωροκάρτα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store-orama.html" target="_blank">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="gift-card" data-city="Θεσσαλονίκη" data-cat="jewelry"
+               data-name="Chronos Lab" data-category="Κοσμηματοπωλείο" data-giftcard="no" data-sameday="yes"
+               data-img="https://i.pinimg.com/736x/9f/f4/72/9ff472f9a5e959bbee444a20d48cd034.jpg">
+        <img class="gift-card__img" alt="Chronos Lab" />
+        <div class="gift-card__body">
+          <h3>Chronos Lab</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Θεσσαλονίκη</span>
+          </div>
+          <p class="muted">Κοσμηματοπωλείο</p>
+          <div class="badges"><span class="badge badge--same">Αυθημερόν</span></div>
+          <ul class="meta"><li>Επιλογές: <strong>Δώρα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Chronos%20Lab">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="gift-card" data-city="Αθήνα" data-cat="flowers"
+               data-name="Bloom & Co" data-category="Ανθοπωλείο" data-giftcard="no" data-sameday="yes"
+               data-img="https://i.pinimg.com/1200x/c2/2f/69/c22f69abb86f9fe7ae8050fea0906a90.jpg">
+        <img class="gift-card__img" alt="Bloom & Co" />
+        <div class="gift-card__body">
+          <h3>Bloom & Co</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Αθήνα</span>
+          </div>
+          <p class="muted">Ανθοπωλείο</p>
+          <div class="badges"><span class="badge badge--same">Αυθημερόν</span></div>
+          <ul class="meta"><li>Επιλογές: <strong>Δώρα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Bloom%20%26%20Co">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="gift-card" data-city="Θεσσαλονίκη" data-cat="flowers"
+               data-name="Anthos" data-category="Ανθοπωλείο" data-giftcard="yes" data-sameday="no"
+               data-img="https://i.pinimg.com/1200x/e6/6e/20/e66e20556a3d10985417a1ff8da1075c.jpg">
+        <img class="gift-card__img" alt="Anthos" />
+        <div class="gift-card__body">
+          <h3>Anthos</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Θεσσαλονίκη</span>
+          </div>
+          <p class="muted">Ανθοπωλείο</p>
+          <div class="badges"><span class="badge badge--card">Δωροκάρτα</span></div>
+          <ul class="meta"><li>Επιλογές: <strong>Δωροκάρτα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Anthos">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="gift-card" data-city="Πάτρα" data-cat="sweets"
+               data-name="Dulce Patisserie" data-category="Γλυκά" data-giftcard="no" data-sameday="yes"
+               data-img="https://i.pinimg.com/736x/65/c2/90/65c2909e5219f8a36f93025e765fae4d.jpg">
+        <img class="gift-card__img" alt="Dulce Patisserie" />
+        <div class="gift-card__body">
+          <h3>Dulce Patisserie</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Πάτρα</span>
+          </div>
+          <p class="muted">Γλυκά</p>
+          <div class="badges"><span class="badge badge--same">Αυθημερόν</span></div>
+          <ul class="meta"><li>Επιλογές: <strong>Δώρα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Dulce%20Patisserie">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="gift-card" data-city="Λάρισα" data-cat="wine"
+               data-name="Oinos Cellar" data-category="Κρασιά" data-giftcard="yes" data-sameday="no"
+               data-img="https://i.pinimg.com/736x/57/b3/b2/57b3b2b0f709d86404eb6b099223696d.jpg">
+        <img class="gift-card__img" alt="Oinos Cellar" />
+        <div class="gift-card__body">
+          <h3>Oinos Cellar</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Λάρισα</span>
+          </div>
+          <p class="muted">Κρασιά</p>
+          <div class="badges"><span class="badge badge--card">Δωροκάρτα</span></div>
+          <ul class="meta"><li>Επιλογές: <strong>Δωροκάρτα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Oinos%20Cellar">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="gift-card" data-city="Αθήνα" data-cat="jewelry"
+               data-name="Aurora Gems" data-category="Κοσμηματοπωλείο" data-giftcard="no" data-sameday="yes"
+               data-img="https://i.pinimg.com/1200x/dc/e1/00/dce100a8967d834e46102ce7f0b50c53.jpg">
+        <img class="gift-card__img" alt="Aurora Gems" />
+        <div class="gift-card__body">
+          <h3>Aurora Gems</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Αθήνα</span>
+          </div>
+          <p class="muted">Κοσμηματοπωλείο</p>
+          <div class="badges"><span class="badge badge--same">Αυθημερόν</span></div>
+          <ul class="meta"><li>Επιλογές: <strong>Δώρα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Aurora%20Gems">Επιλογή δώρου</a>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="gift-card" data-city="Θεσσαλονίκη" data-cat="sweets"
+               data-name="Zucchero" data-category="Γλυκά" data-giftcard="yes" data-sameday="yes"
+               data-img="https://i.pinimg.com/736x/02/76/a2/0276a2842437c48769146530ab077b28.jpg">
+        <img class="gift-card__img" alt="Zucchero" />
+        <div class="gift-card__body">
+          <h3>Zucchero</h3>
+          <div class="badges badges--row">
+            <span class="badge badge--city">Θεσσαλονίκη</span>
+          </div>
+          <p class="muted">Γλυκά</p>
+          <div class="badges">
+            <span class="badge badge--same">Αυθημερόν</span>
+            <span class="badge badge--card">Δωροκάρτα</span>
+          </div>
+          <ul class="meta"><li>Επιλογές: <strong>Δώρα</strong> • <strong>Δωροκάρτα</strong></li></ul>
+        </div>
+        <div class="gift-card__cta">
+          <a class="btn btn-primary" href="store.html?store=Zucchero">Επιλογή δώρου</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="note">Demo περιεχόμενο για παρουσίαση. Τα ονόματα/εικόνες είναι ενδεικτικά.</p>
+  </div>
+</section>
+
+
+    
+  <!-- Coming Soon / Φόρμες -->
+  <section id="forms" class="section">
+  <div class="container forms">
+    <h2>Coming Soon — Δήλωσε ενδιαφέρον</h2>
+    <div class="forms__grid">
+      <!-- Για Χρήστες -->
+      <form id="userForm" class="card">
+        <h3>Για Χρήστες (Early Access)</h3>
+
+        <label>Όνομα
+          <input type="text" id="u_first" name="firstName" required />
+        </label>
+
+        <label>Επώνυμο
+          <input type="text" id="u_last" name="lastName" required />
+        </label>
+
+        <label>Email
+          <input type="email" id="u_email" name="email" required />
+        </label>
+
+        <label>Τηλέφωνο
+          <input type="tel" id="u_phone" name="phone" placeholder="10 ψηφία" required />
+        </label>
+
+        <label>Πόλη
+          <input type="text" id="u_city" name="city" placeholder="π.χ. Πάτρα" required />
+        </label>
+
+        <label>Τι προτιμάς περισσότερο;
+          <select id="u_pref" name="pref">
+            <option value="Δώρα">Δώρα από τοπικά μαγαζιά</option>
+            <option value="Δωροκάρτα">Δωροκάρτα</option>
+            <option value="Both">Και τα δύο</option>
+          </select>
+        </label>
+
+        <div class="inline-check">
+          <input type="checkbox" id="u_marketing" name="marketing" />
+          <label for="u_marketing">Συμφωνώ να επικοινωνήσετε μαζί μου για το launch.</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Αποστολή</button>
+        <p class="form-msg" id="u_msg"></p>
+      </form>
+
+      <!-- Για Καταστήματα -->
+      <form id="storeForm" class="card">
+        <h3>Για Καταστήματα (Γίνε συνεργάτης)</h3>
+
+        <label>Επωνυμία καταστήματος
+         <input type="text"  id="s_name"    name="storeName" required />
+        </label>
+
+        <label>Υπεύθυνος επικοινωνίας
+          <input type="text"  id="s_contact" name="contact"    required />
+        </label>
+
+        <label>Email
+          <input type="email" id="s_email"   name="email"      required />
+        </label>
+
+        <label>Τηλέφωνο
+          <input type="tel"   id="s_phone"   name="phone" placeholder="10 ψηφία" required />
+        </label>
+
+        <label>Πόλη λειτουργίας
+          <input type="text"  id="s_city"    name="city" placeholder="π.χ. Λάρισα" required />
+        </label>
+
+        <label>Κατηγορία καταστήματος
+          <input type="text"  id="s_category"name="category" placeholder="π.χ. Κοσμηματοπωλείο / Ανθοπωλείο" required />
+        </label>
+
+        <label>Δυνατότητα αυθημερόν παράδοσης
+          <select id="s_same" name="sameDay">
+            <option value="Ναι">Ναι</option>
+            <option value="Όχι">Όχι</option>
+          </select>
+        </label>
+
+  <div class="form-check">
+    <input type="checkbox" id="s_terms" name="terms" required />
+    <label for="s_terms" class="one-line">
+    Αποδέχομαι τους <a href="#" id="openTerms">όρους συνεργασίας</a>
+    </label>
+  </div>
+
+
+
+        <button type="submit" class="btn btn-primary">Αποστολή</button>
+        <p class="form-msg" id="s_msg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<section id="birthday" class="section">
+  <div class="container forms">
+    <h2>Υπενθύμιση Γενεθλίων</h2>
+    <form id="birthdayForm" class="card">
+      <label>Το email σου (για την ειδοποίηση)
+        <input type="email" name="ownerEmail" id="b_ownerEmail" required />
+      </label>
+
+      <label>Όνομα φίλου/ης
+        <input type="text" name="friendName" id="b_friendName" required />
+      </label>
+
+      <label>Ημερομηνία γενεθλίων
+        <input type="date" name="birthdayDate" id="b_date" required />
+      </label>
+
+      <label>Πόλη φίλου/ης (προαιρετικό)
+        <input type="text" name="friendCity" id="b_city" placeholder="π.χ. Αθήνα" />
+      </label>
+
+      <label>Ειδοποίησε με:
+        <select name="leadDays" id="b_leadDays">
+          <option value="7">7 μέρες πριν</option>
+          <option value="3">3 μέρες πριν</option>
+          <option value="1" selected>1 μέρα πριν</option>
+        </select>
+      </label>
+
+      <div class="inline-check">
+        <input type="checkbox" id="b_marketing" name="marketing" />
+        <label for="b_marketing">Θέλω προτάσεις δώρων για την πόλη του/της.</label>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Αποθήκευση υπενθύμισης</button>
+      <p class="form-msg" id="b_msg"></p>
+    </form>
+  </div>
+</section>
+
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+  <div class="container faq">
+    <h2>Συχνές ερωτήσεις</h2>
+
+    <!-- Αναζήτηση -->
+    <div class="faq__search">
+      <input id="faqSearch" type="text" placeholder="Αναζήτηση στο FAQ (π.χ. παράδοση, δωροκάρτα)…" />
+      <small id="faqCount" class="faq__count"></small>
+    </div>
+
+    <!-- Κάλυψη & πόλεις -->
+    <details class="faq__item">
+      <summary>Σε ποιες πόλεις λειτουργεί το BirthdayGo;</summary>
+      <div class="faq__content">
+        Ξεκινάμε όπου υπάρχει επαρκές ενδιαφέρον από τοπικά καταστήματα με δυνατότητα άμεσης παράδοσης.
+        Προτεραιότητα μεγάλα αστικά κέντρα, έπειτα επέκταση. Δήλωσε ενδιαφέρον για την πόλη σου στη φόρμα.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Γίνεται παράδοση την ίδια μέρα παντού;</summary>
+      <div class="faq__content">
+        Η αυθημερόν παράδοση είναι διαθέσιμη όπου υπάρχει συνεργάτης διανομής (π.χ. Wolt) και κατάστημα με σχετική δυνατότητα.
+        Θα το βλέπεις καθαρά πριν ολοκληρώσεις την παραγγελία.
+      </div>
+    </details>
+
+    <!-- Δώρα & δωροκάρτα -->
+    <details class="faq__item">
+      <summary>Τι είδη δώρων θα βρίσκω;</summary>
+      <div class="faq__content">
+        Ξεκινάμε με <strong>κοσμηματοπωλεία</strong> και <strong>ανθοπωλεία</strong>. Σταδιακά προστίθενται γλυκά, κρασιά, βιβλία, gadgets κ.ά.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Πώς λειτουργεί η δωροκάρτα;</summary>
+      <div class="faq__content">
+        Στέλνεις ψηφιακή δωροκάρτα. Ο παραλήπτης διαλέγει προϊόν από συνεργάτες της πόλης του και ορίζει παράδοση (όπου υποστηρίζεται κι αυθημερόν).
+      </div>
+    </details>
+
+    <!-- Παραγγελία & παράδοση -->
+    <details class="faq__item">
+      <summary>Ποια είναι τα cut-off για αυθημερόν;</summary>
+      <div class="faq__content">
+        Κάθε συνεργάτης ορίζει το τελευταίο επιτρεπτό ωράριο. Παραγγελίες μετά το cut-off εκτελούνται την επόμενη εργάσιμη.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Ποιος κάνει τη διανομή;</summary>
+      <div class="faq__content">
+        Είτε το ίδιο το κατάστημα, είτε συνεργάτης διανομής (π.χ. Wolt). Θα λαμβάνεις εκτιμώμενη ώρα και, όπου γίνεται, live tracking.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Μπορώ να παρακολουθώ την παραγγελία μου;</summary>
+      <div class="faq__content">
+        Ναι. Για τρίτους παρόχους θα λάβεις link παρακολούθησης. Για παραδόσεις από το κατάστημα, ενημερώνεσαι από τα στοιχεία επικοινωνίας.
+      </div>
+    </details>
+
+    <!-- Πληρωμές -->
+    <details class="faq__item">
+      <summary>Τι χρεώσεις υπάρχουν;</summary>
+      <div class="faq__content">
+        Πληρώνεις την τιμή του προϊόντος όπως στο κατάστημα. Τυχόν κόστος παράδοσης εξαρτάται από απόσταση/πάροχο και φαίνεται στο checkout.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Ποιοι τρόποι πληρωμής υποστηρίζονται;</summary>
+      <div class="faq__content">
+        Κάρτες (χρεωστικές/πιστωτικές) και ψηφιακά πορτοφόλια, όπου διαθέσιμα. Αν κάποιο κατάστημα απαιτεί προπληρωμή, θα αναφέρεται.
+      </div>
+    </details>
+
+    <!-- Υποστήριξη & λογαριασμός -->
+    <details class="faq__item">
+      <summary>Πώς λειτουργούν οι υπενθυμίσεις γενεθλίων;</summary>
+      <div class="faq__content">
+        Καταχωρείς φίλους/ημερομηνίες και ορίζεις ειδοποιήσεις (π.χ. 7, 3, 1 ημέρα πριν). Προτείνουμε ιδέες βάσει πόλης και προτιμήσεων.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Χρειάζεται λογαριασμός για αγορά;</summary>
+      <div class="faq__content">
+        Για γρήγορη αγορά μπορείς και ως επισκέπτης. Για υπενθυμίσεις/ιστορικό/αποθηκευμένα προφίλ απαιτείται λογαριασμός.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Πώς προστατεύετε τα δεδομένα μου;</summary>
+      <div class="faq__content">
+        Τα δεδομένα χρησιμοποιούνται αποκλειστικά για την παροχή της υπηρεσίας και τηρούνται με βάση την ισχύουσα νομοθεσία.
+        Οι πληρωμές γίνονται από πιστοποιημένους παρόχους.
+      </div>
+    </details>
+
+    <details class="faq__item">
+      <summary>Χρειάζομαι βοήθεια. Πώς επικοινωνώ;</summary>
+      <div class="faq__content">
+        Στείλε email στο <a href="mailto:support@birthdaygo.app">support@birthdaygo.app</a>. Συνήθως απαντάμε εντός 24 ωρών.
+      </div>
+    </details>
+  </div>
+</section>
+
+
+  <!-- Terms modal -->
+  <div id="termsModal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <h3>Όροι Συνεργασίας</h3>
+      <p>Οι όροι ισχύουν για συνεργαζόμενα καταστήματα του BirthdayGo.</p>
+      <h4>1. Συνεργασία & Περιεχόμενο</h4>
+      <ul>
+        <li>Το κατάστημα παρέχει ακριβείς τιμές, στοκ και χρόνους παράδοσης.</li>
+        <li>Το φωτογραφικό υλικό πρέπει να είναι νόμιμο και χωρίς δικαιώματα τρίτων.</li>
+      </ul>
+      <h4>2. Παραγγελίες & Παράδοση</h4>
+      <ul>
+        <li>Ακύρωση/αντικατάσταση σύμφωνα με την πολιτική του καταστήματος και του παρόχου διανομής.</li>
+        <li>Για αυθημερόν, ισχύουν cut-off που ορίζει το κατάστημα.</li>
+      </ul>
+      <h4>3. Οικονομικά</h4>
+      <ul>
+        <li>Η τιμολόγηση γίνεται από το κατάστημα. Τυχόν προμήθειες/χρεώσεις παράδοσης εμφανίζονται στον πελάτη.</li>
+      </ul>
+      <h4>4. Νομικά & Δεδομένα</h4>
+      <ul>
+        <li>Συμμόρφωση με ισχύουσα νομοθεσία. Τα δεδομένα χρησιμοποιούνται αποκλειστικά για την παροχή της υπηρεσίας.</li>
+      </ul>
+      <div class="terms__footer">
+        <button class="btn btn-secondary" id="closeTerms">Κλείσιμο</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="section">
+    <div class="container">
+      <p class="muted">© BirthdayGo — demo παρουσίασης.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Orama Jewelry — BirthdayGo</title>
+  <!-- Χρησιμοποιεί τα ίδια styles.css -->
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Μικρές πινελιές ειδικά για τη σελίδα καταστήματος */
+    .store-hero{
+      background: var(--card);
+      border-bottom:1px solid var(--border);
+      text-align:center;
+      padding:48px 0;
+    }
+    .store-hero h1{ font-size:36px; margin-bottom:6px; }
+    .store-hero .muted{ font-size:14px; }
+
+    .store-top{
+      display:grid; grid-template-columns: 1.15fr 1fr; gap:22px;
+    }
+    @media (max-width:900px){ .store-top{ grid-template-columns:1fr; } }
+
+    .store-photo{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius:14px; overflow:hidden;
+      box-shadow:0 2px 8px rgba(0,0,0,.08);
+    }
+    .store-photo img{ width:100%; height:380px; object-fit:cover; display:block; }
+
+    .store-info{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:18px;
+      display:flex; flex-direction:column; gap:10px;
+    }
+    .store-info .row{ display:flex; gap:10px; flex-wrap:wrap; }
+    .store-info .badge{ margin-right:6px; }
+    .store-info ul{ list-style:none; padding:0; margin:6px 0 0; }
+    .store-info li{ padding:6px 0; border-bottom:1px dashed var(--border); }
+    .store-info li:last-child{ border-bottom:0; }
+    .store-actions{ margin-top:auto; display:flex; gap:10px; flex-wrap:wrap; }
+
+    .products-grid{ margin-top:22px; }
+    .products-grid .gift-card__img{ height:180px; }
+    .crumbs{ color:var(--muted); font-size:14px; margin-bottom:8px; }
+    .crumbs a{ color:var(--muted); }
+    .crumbs a:hover{ color:var(--text); }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header__row">
+      <a class="logo" href="index.html">BirthdayGo</a>
+      <nav class="nav">
+        <a href="index.html#how">Πώς δουλεύει</a>
+        <a href="index.html#gifts">Δώρα</a>
+        <a href="index.html#forms">Coming Soon</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="store-hero">
+    <div class="container">
+      <div class="crumbs">
+        <a href="index.html#gifts">Δώρα</a> • <span>Orama Jewelry</span>
+      </div>
+      <h1>Orama Jewelry</h1>
+      <p class="muted">Κοσμηματοπωλείο • Αθήνα — Αυθημερόν παράδοση &amp; Δωροκάρτα</p>
+    </div>
+  </section>
+
+  <!-- Top block: photo + info -->
+  <section class="section">
+    <div class="container store-top">
+      <div class="store-photo">
+        <img src="https://i.pinimg.com/1200x/8a/83/13/8a8313264a64afc027d0b20049598485.jpg"
+             alt="Orama Jewelry" />
+      </div>
+
+      <aside class="store-info">
+        <div class="row">
+          <span class="badge badge--city">Αθήνα</span>
+          <span class="badge badge--same">Αυθημερόν</span>
+          <span class="badge badge--card">Δωροκάρτα</span>
+        </div>
+
+        <ul>
+          <li><strong>Κατηγορία:</strong> Κοσμηματοπωλείο</li>
+          <li><strong>Διεύθυνση:</strong> Ερμού 123, Σύνταγμα</li>
+          <li><strong>Ωράριο:</strong> Δευ–Σαβ 10:00–20:00</li>
+          <li><strong>Τηλέφωνο:</strong> 210 000 0000</li>
+          <li><strong>Instagram:</strong> <a href="#" target="_blank">@orama_jewelry</a></li>
+          <li><strong>Παράδοση:</strong> Μέσω Wolt στην ίδια μέρα εντός πόλης</li>
+        </ul>
+
+        <div class="store-actions">
+          <a class="btn btn-primary" href="#products">Δες τα προϊόντα</a>
+          <a class="btn btn-secondary" href="#">Ζήτα δωροκάρτα</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2 style="margin-bottom:12px;">Προϊόντα</h2>
+      <p class="muted" style="margin-bottom:14px;">Επιλεγμένες προτάσεις από το κατάστημα.</p>
+
+      <div class="gifts__grid products-grid">
+        <!-- Product 1 -->
+        <article class="gift-card">
+          <img class="gift-card__img"https
+               src="https://i.pinimg.com/474x/21/3e/0f/213e0f1fe77713cbedd8f86cc6b83ad5.jpg"
+               alt="Ασημένιο βραχιόλι" />
+          <div class="gift-card__body">
+            <h3>Ανδρικό Βραχιόλι Emporio Armani EGS2435040 Χειροπέδα Ασημί</h3>
+            <div class="badges">
+              <span class="badge">925</span>
+              <span class="badge">Minimal</span>
+            </div>
+            <ul class="meta">
+              <li><strong>Παράδοση:</strong> Αυθημερόν</li>
+            </ul>
+          </div>
+          <div class="gift-card__cta">
+            <a class="btn btn-primary" href="#">Ενδιαφέρον</a>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="gift-card">
+          <img class="gift-card__img"
+               src="https://i.pinimg.com/736x/8a/32/83/8a3283b7af513f3c89dce534c7d1a07d.jpg"
+               alt="Χειροποίητο κολιέ" />
+          <div class="gift-card__body">
+            <h3>Kyklos Jewelry - Classic Gourmet Chain Necklace - Silver 925 / 50 cm</h3>
+            <div class="badges">
+              <span class="badge">Gold plated</span>
+              <span class="badge">Best seller</span>
+            </div>
+            <ul class="meta">
+              <li><strong>Παράδοση:</strong> Αυθημερόν</li>
+            </ul>
+          </div>
+          <div class="gift-card__cta">
+            <a class="btn btn-primary" href="#">Ενδιαφέρον</a>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="gift-card">
+          <img class="gift-card__img"
+               src="https://i.pinimg.com/736x/65/f4/93/65f4934036cfd796149f9ee1b13e5fff.jpg"
+               alt="Ρολόι" />
+          <div class="gift-card__body">
+            <h3>Emporio Armani AR2434 Men's Chronograph Date Bracelet Strap Watch, Silver/Black</h3>
+            <div class="badges">
+              <span class="badge">Statement</span>
+              <span class="badge">Χωρίς νικέλιο</span>
+            </div>
+            <ul class="meta">
+              <li><strong>Παράδοση:</strong> Αυθημερόν</li>
+            </ul>
+          </div>
+          <div class="gift-card__cta">
+            <a class="btn btn-primary" href="#">Ενδιαφέρον</a>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="gift-card">
+          <img class="gift-card__img"
+               src="https://michalopoulosjewellery.gr/wp-content/uploads/2025/02/193662C01-54.jpg"
+               alt="Δαχτυλίδι" />
+          <div class="gift-card__body">
+            <h3>PANDORA TIMELESS Δαχτυλίδι με Στεφάνι με Πέτρες σε Σχήμα Καρδιάς</h3>
+            <div class="badges">
+              <span class="badge">Zircon</span>
+              <span class="badge">Κομψό</span>
+            </div>
+            <ul class="meta">
+              <li><strong>Παράδοση:</strong> Αυθημερόν</li>
+            </ul>
+          </div>
+          <div class="gift-card__cta">
+            <a class="btn btn-primary" href="#">Ενδιαφέρον</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© BirthdayGo</div>
+  </footer>
+
+  <script>
+    // Προαιρετικό: κάνε highlight "Δώρα" στο μενού όταν ανοίγει αυτή η σελίδα
+    document.addEventListener('DOMContentLoaded', () => {
+      const giftsLink = document.querySelector('.nav a[href*="#gifts"]');
+      if (giftsLink) giftsLink.classList.add('active');
+    });
+  </script>
+</body>
+</html>
